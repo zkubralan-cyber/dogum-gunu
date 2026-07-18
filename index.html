@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İyi ki Doğdun Aşkım ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0b0b17;
+overflow:hidden;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(white 1px,transparent 1px);
+background-size:40px 40px;
+animation:move 50s linear infinite;
+opacity:.5;
+}
+
+@keyframes move{
+from{transform:translateY(0);}
+to{transform:translateY(100px);}
+}
+
+.card{
+position:relative;
+z-index:2;
+max-width:700px;
+padding:35px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+border-radius:25px;
+box-shadow:0 0 30px rgba(255,0,90,.3);
+}
+
+h1{
+font-size:40px;
+margin-bottom:15px;
+color:#ff5d8f;
+}
+
+h2{
+font-weight:normal;
+margin-bottom:25px;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:#ff4f81;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#message{
+display:none;
+margin-top:30px;
+font-size:19px;
+line-height:1.8;
+white-space:pre-line;
+}
+
+.heart{
+font-size:65px;
+animation:beat 1s infinite;
+margin-bottom:15px;
+}
+
+@keyframes beat{
+0%,100%{transform:scale(1);}
+50%{transform:scale(1.2);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>İyi ki Doğdun Aşkım</h1>
+
+<h2>Happy Birthday Berkay 🎂<br>19 July 2000</h2>
+
+<button onclick="showMessage()">Surprizi Aç 🎁</button>
+
+<div id="message">
+
+Hayatimin anlami ve onemi, iyi ki dogdun askim. ❤️
+
+Iyi ki seni tanimisim.
+
+Hayatima girdigin gunden beri bana hissettirdigin her guzel duygu icin sana minnettarim.
+
+Hayatimda tanidigim en guclu ve en iyi kalpli kisilerden birisin.
+
+Bana olan davranislarini, beni sevisini ve bana verdigin tum umutlari cok seviyorum.
+
+Belki bugun yaninda degilim ama kalbim her zaman seninle.
+
+En buyuk dilegim, bundan sonraki dogum gunlerini birlikte kutlayabilmek.
+
+Seni cok seviyorum.
+
+Iyi ki varsin.
+Iyi ki dogdun. ❤️
+
+Nice birlikte, saglikli ve mutlu yillara...
+
+❤️ Kubra ❤️
+
+<br><br>
+
+<a href="https://www.youtube.com/results?search_query=Gokhan+Turkmen+Ask" target="_blank">
+<button>🎵 Sarkimizi Cal</button>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+
+document.querySelector("button").style.display="none";
+
+document.getElementById("message").style.display="block";
+
+confetti();
+
+}
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+let c=document.createElement("div");
+
+c.innerHTML="❤️";
+
+c.style.position="fixed";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.top="-20px";
+
+c.style.fontSize=(15+Math.random()*25)+"px";
+
+c.style.animation=`fall ${3+Math.random()*4}s linear forwards`;
+
+document.body.appendChild(c);
+
+setTimeout(()=>c.remove(),7000);
+
+}
+
+}
+
+let style=document.createElement("style");
+
+style.innerHTML=`
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(720deg);
+opacity:0;
+}
+}
+`;
+
+document.head.appendChild(style);
+
+</script>
+
+</body>
+</html>
